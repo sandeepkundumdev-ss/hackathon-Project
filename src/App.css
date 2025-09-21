@@ -1,0 +1,19 @@
+.App {
+  text-align: center;
+}
+
+.mention-highlight {
+  color: #1890ff;
+  font-weight: 500;
+}
+
+.message-container {
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.notification-badge {
+  position: absolute;
+  top: -5px;
+  right: -5px;
+}
