@@ -26,7 +26,7 @@ const Login = () => {
     <div className="login-page">
       <Card title="Login" className="login-card">
         <Form
-          name="login"
+          name="Login"
           onFinish={onFinish}
           autoComplete="off"
           layout="vertical"
